@@ -1,4 +1,4 @@
-# TP1 - Bases du Prompt Engineering
+#  Bases du Prompt Engineering
 
 Notebook de démonstration pour découvrir les bases du prompt engineering avec Python et LangChain, en combinant:
 - tokenisation,
